@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lau food</title>
+    <link rel="icon" type="image/x-icon" href="/static/favicon.ico">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="icon" type="image/x-icon" href="/static/favicon.ico">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Dancing+Script:wght@400..700&family=Savate:ital,wght@0,200..900;1,200..900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Savate:ital,wght@0,200..900;1,200..900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Savate:ital,wght@0,200..900;1,200..900&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <style>
+        .product-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+        }
+        .cart-item {
+            transition: all 0.3s ease;
+        }
+    </style>
+</head>
+<body class="font-sans antialiased bg-white">
+    <!-- Navigation -->
+    <nav class="bg-[#384454] shadow-sm fixed top-0 left-0 w-full z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16">
+                <div class="flex items-center">
+                    <span class="ml-2 text-2xl font-bold text-[#E1A624]" style="font-family: dancing script;">Lau Food<i class="fa-solid fa-utensils text-xl" style="color: #E1A624;"></i></span>
+                </div>
+                <div class="flex items-center space-x-4">
+                    <a href="#" class="relative">
+                        <i class="fa-solid fa-cart-shopping" style="color: #E1A624;"></i>
+                        <span id="cart-count" class="absolute -top-2 -right-2 bg-black text-white text-xs rounded-full h-5 w-5 flex items-center justify-center">0</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+    <!-- Hero Section -->
+<section class="hero- bg- py-16">
+   
+    <div class="text-white bg-cover h-80 bg-center" style="background-image:  linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('./Attiéké.jpg')">
+        <div class="max-w-7xl mx-auto py-16 px-4 sm:py-24 sm:px-6 lg:px-8">
+        </div>
+        <div class="max-w-6xl mx-auto px-4 text-center mt-8 items-center " style="margin-top: -50px; font-family: dancing script;">
+        <h1 class="text-3xl md:text-5xl font-bold text-[#E1A624] mb-4" >
+          <span class="font-bold text-7xl"> L</span>au <span class="font-bold text-7xl ">F</span>ood
+        </h1>
+         <p class="text-xl text-White font-bold mb-8" style="font-family: Bebas Neue;">
+           Chaque bouchée est un mélange de douceur.
+        </p>
+        <div class="relative z-10 flex flex-col items-center justify-center h-full text-center" style="margin-top: -40px;">
+          <h1 class="text-xl font-bold mb-4" style="font-family: Bebas Neue;">Découvrez nos délicieux plats</h1>
+          <button class="bg-[#E1A624] hover:bg-[#a86e35] text-white font-semibold py-2 px-6 rounded-full shadow-lg transition duration-300" style="font-family: Bebas Neue;">
+            Commander maintenant
+          </button>
+       </div>
+     </div>
+    </div>
+
+  
+</section>
+ 
+<!-- Product Selection -->
+        <section class="mb-12">
+            <div class="flex justify-center">
+                <h2 class="text-2xl font-bold mb-6 text-[#E1A624] text-center flex items-center" style="font-family: Bebas Neue; position:center; margin-bottom: 40px;">
+                <i data-feather="shopping-bag" class="mr-2"></i>
+                Les plus commandés
+            </h2>
+            </div>
+            
+            <div class="grid grid-cols-2 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Product 1 -->
+                <div class="product-card bg-[#384454] rounded-xl shadow-md overflow-hidden transition duration-300">
+                    <img src="./Alloco oeuf.jpg" alt="Produit 1" class="w-full h-48 object-cover">
+                    <div class="p-5">
+                        <h3 class="font-bold  mb-2 text-white" style="font-size: 20px;">Alloco avec Oeufs</h3>
+                        
+                        <div class="flex justify-between items-center">
+                            <span class="font-bold text-[#E1A624]" style="font-size: 18px;" >2.500 CFA</span>
+                            <div class="flex items-center" style="margin-top: 5px;">
+                                <button class="decrement-btn bg-gray-200 px-2 rounded-l" data-id="1">-</button>
+                                <input type="number" min="0" value="0" class="quantity-input w-12 text-center border-t border-b border-gray-200" data-id="1" data-price="2000" data-name="Boîte Gourmande">
+                                <button class="increment-btn bg-gray-200 px-2 rounded-r" data-id="1">+</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 2 -->
+                <div class="product-card bg-[#384454] rounded-xl shadow-md overflow-hidden transition duration-300">
+                    <img src="./Crepe choco.jpg" alt="Produit 2" class="w-full h-48 object-cover">
+                    <div class="p-5">
+                        <h3 class="font-bold  mb-2 text-white" style="font-size: 18px;">5 Crêpes au chocolat</h3>
+                        
+                        <div class="flex justify-between items-center">
+                            <span class="font-bold text-[#E1A624] text-center" style="font-size: 18px;">2.000 CFA</span>
+                            <div class="flex items-center " style="margin-top: 5px;">
+                                <button class="decrement-btn bg-gray-200 px-2 rounded-l" data-id="2">-</button>
+                                <input type="number" min="0" value="0" class="quantity-input w-12 text-center border-t border-b border-gray-200" data-id="2" data-price="2000" data-name="Panier Bio">
+                                <button class="increment-btn bg-gray-200 px-2 rounded-r" data-id="2">+</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 3 -->
+                <div class="product-card bg-[#384454] rounded-xl shadow-md overflow-hidden transition duration-300">
+                    <img src="./APB.jpg" alt="Produit 3" class="w-full h-48 object-cover">
+                    <div class="p-5">
+                        <h3 class="font-bold mb-2 text-white" style="font-size: 15px ; ">Attiéké + 3 morceaux poulets</h3>
+                        
+                        <div class="flex justify-between items-center">
+                            <span class="font-bold text-[#E1A624] text-center" style="font-size: 18px;">4.500 CFA</span>
+                            <div class="flex items-center" style="margin-top: 5px;">
+                                <button class="decrement-btn bg-gray-200 px-2 rounded-l" data-id="3">-</button>
+                                <input type="number" min="0" value="0" class="quantity-input w-12 text-center border-t border-b border-gray-200" data-id="3" data-price="2500" data-name="Kit Technologie">
+                                <button class="increment-btn bg-gray-200 px-2 rounded-r" data-id="3">+</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+               
+            </div>
+        </section>
+        <!-- Checkout Modal -->
+        <div id="checkoutModal" class="hidden fixed inset-0 bg-black bg-opacity-50 flex items-center justify-center z-50 px-4">
+            <div class="bg-white rounded-xl shadow-2xl max-w-md w-full max-h-[90vh] overflow-y-auto">
+                <div class="p-6">
+                    <div class="flex justify-between items-center mb-4">
+                        <h3 class="text-xl font-bold text-gray-800">Finaliser la commande</h3>
+                        <button id="closeModalBtn" class="text-gray-500 hover:text-gray-700">
+                            <i data-feather="x"></i>
+                        </button>
+                    </div>
+
+                    <form id="checkoutForm" class="space-y-4">
+                        <h4 class="font-semibold text-gray-700 border-b pb-2">Informations personnelles</h4>
+                        
+                        <div>
+                            <label for="name" class="block text-sm font-medium text-gray-700 mb-1">Nom complet</label>
+                            <input type="text" id="name" required class="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-purple-500">
+                        </div>
+
+                        <div>
+                            <label for="email" class="block text-sm font-medium text-gray-700 mb-1">Email</label>
+                            <input type="email" id="email" required class="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-purple-500">
+                        </div>
+
+                        <div>
+                            <label for="phone" class="block text-sm font-medium text-gray-700 mb-1">Téléphone</label>
+                            <input type="tel" id="phone" required class="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-purple-500">
+                        </div>
+
+                        <h4 class="font-semibold text-gray-700 border-b pb-2 mt-6">Adresse de livraison</h4>
+
+                        
+
+                        <div class="grid grid-cols-2 gap-4">
+                            <div>
+                                <label for="postal" class="block text-sm font-medium text-gray-700 mb-1">jour</label>
+                                <input type="date" id="postal" required class="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-purple-500">
+                            </div>
+                            <div>
+                                <label for="city" class="block text-sm font-medium text-gray-700 mb-1">Heure</label>
+                                <input type="time" id="city" required class="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-purple-500">
+                            </div>
+                        </div>
+
+                        <div>
+                            <label for="country" class="block text-sm font-medium text-gray-700 mb-1">Pays</label>
+                            <select id="country" required class="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-purple-500">
+                                <option value="">Sélectionnez une commune</option>
+                                <option value="FR">Cocody</option>
+                                <option value="BE">Yopougon</option>
+                                <option value="CH">Adjamé</option>
+                                <option value="LU">Abidjan Sud(Marc,Koum,Treich,Port-b)</option>
+                                <option value="CA">Attécoubé, Anyama, Abobo</option>
+                            </select>
+                        </div>
+
+                         <div>
+                            <label for="address" class="block text-sm font-medium text-gray-700 mb-1">Quartier</label>
+                            <input type="text" id="address" required class="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-purple-500">
+                        </div>
+
+                        <h4 class="font-semibold text-gray-700 border-b pb-2 mt-6">Récapitulatif</h4>
+                        
+                        <div id="orderSummary" class="space-y-2 mb-4">
+                            <!-- Items will be added here dynamically -->
+                        </div>
+
+                        <div class="border-t pt-2">
+                            <p class="flex justify-between font-semibold">
+                                <span>Total:</span>
+                                <span id="modalTotal">0.00CFA</span>
+                            </p>
+                        </div>
+
+                        <button type="submit" class="w-full bg-purple-600 text-white py-3 rounded-lg hover:bg-purple-700 transition font-semibold mt-4">
+                            Confirmer la commande
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+
+        <!-- Confirmation Modal -->
+        <div id="confirmationModal" class="hidden fixed inset-0 bg-black bg-opacity-50 flex items-center justify-center z-50 px-4">
+            <div class="bg-white rounded-xl shadow-2xl max-w-md w-full p-6">
+                <div class="text-center">
+                    <div class="mx-auto flex items-center justify-center h-12 w-12 rounded-full bg-green-100 mb-4">
+                        <i data-feather="check" class="text-green-600"></i>
+                    </div>
+                    <h3 class="text-lg font-medium text-gray-900 mb-2">Commande confirmée!</h3>
+                    <p class="text-sm text-gray-500 mb-6">Merci pour votre achat. Nous avons envoyé un email de confirmation avec les détails de votre commande.</p>
+                    <button id="closeConfirmationBtn" class="px-4 py-2 bg-purple-600 text-white rounded-md hover:bg-purple-700 focus:outline-none focus:ring-2 focus:ring-purple-500 focus:ring-offset-2">
+                        Retour à l'accueil
+                    </button>
+                </div>
+            </div>
+        </div>
+    </main>
+
