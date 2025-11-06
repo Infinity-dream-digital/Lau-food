@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lau food</title>
+    <link rel="icon" type="image/x-icon" href="/static/favicon.ico">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="icon" type="image/x-icon" href="/static/favicon.ico">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Dancing+Script:wght@400..700&family=Savate:ital,wght@0,200..900;1,200..900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Savate:ital,wght@0,200..900;1,200..900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Savate:ital,wght@0,200..900;1,200..900&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <style>
+        .product-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+        }
+        .cart-item {
+            transition: all 0.3s ease;
+        }
+    </style>
+</head>
+<body class="font-sans antialiased bg-white">
+    <!-- Navigation -->
+    <nav class="bg-[#384454] shadow-sm fixed top-0 left-0 w-full z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16">
+                <div class="flex items-center">
+                    <span class="ml-2 text-2xl font-bold text-[#E1A624]" style="font-family: dancing script;">Lau Food<i class="fa-solid fa-utensils text-xl" style="color: #E1A624;"></i></span>
+                </div>
+                <div class="flex items-center space-x-4">
+                    <a href="#" class="relative">
+                        <i class="fa-solid fa-cart-shopping" style="color: #E1A624;"></i>
+                        <span id="cart-count" class="absolute -top-2 -right-2 bg-black text-white text-xs rounded-full h-5 w-5 flex items-center justify-center">0</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+ 
+<!-- Product Selection -->
+        <section class="mb-12">
+            <div class="flex justify-center " style="margin-top: 150px;">
+                <h2 class="text-4xl font-bold mb-6 text-[#E1A624] text-center flex items-center" style="font-family: Bebas Neue; position:center; margin-bottom: 40px;">
+                <i data-feather="shopping-bag" class="mr-2"></i>
+                MENU
+                 </h2>
+            </div>
+            <div class="flex justify-center ">
+                <h2 class="text-2xl font-bold mb-6 text-[#E1A624] text-center flex items-center" style="font-family: Bebas Neue; position:center; margin-bottom: 40px;">
+                <i data-feather="shopping-bag" class="mr-2"></i>
+                Plats
+                 </h2>
+            </div>
+            
+            <div class="grid grid-cols-2 md:grid-cols-2 lg:grid-cols-3 gap-3">
+                <!-- Product 1 -->
+                <div class="product-card bg-[#384454] rounded-xl shadow-md overflow-hidden transition duration-300">
+                    <img src="./Alloco oeuf.jpg" alt="Produit 1" class="w-full h-48 object-cover">
+                    <div class="p-5">
+                        <h3 class="font-bold  mb-2 text-white" style="font-size: 20px;">Alloco avec Oeufs</h3>
+                        
+                        <div class="flex justify-between items-center">
+                            <span class="font-bold text-[#E1A624]" style="font-size: 18px;" >2.500 CFA</span>
+                            <div class="flex items-center" style="margin-top: 5px;">
+                                <button class="decrement-btn bg-[#E1A624] text-[#384454] px-2 rounded-l" data-id="1">-</button>
+                                <input type="number" min="0" value="0" class="quantity-input w-12 text-center border-t border-b border-gray-200" data-id="1" data-price="2000" data-name="Boîte Gourmande">
+                                <button class="increment-btn bg-[#E1A624] text-[#384454] px-2 rounded-r" data-id="1">+</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 2 -->
+                <div class="product-card bg-[#384454] rounded-xl shadow-md overflow-hidden transition duration-300">
+                    <img src="./Pate.jpg" alt="Produit 2" class="w-full h-48 object-cover">
+                    <div class="p-5">
+                        <h3 class="font-bold  mb-2 text-white" style="font-size: 18px;">Pâte au fromage</h3>
+                        
+                        <div class="flex justify-between items-center">
+                            <span class="font-bold text-[#E1A624] text-center" style="font-size: 18px;">2.000 CFA</span>
+                            <div class="flex items-center " style="margin-top: 5px;">
+                                <button class="decrement-btn bg-[#E1A624] text-[#384454] px-2 rounded-l" data-id="2">-</button>
+                                <input type="number" min="0" value="0" class="quantity-input w-12 text-center border-t border-b border-gray-200" data-id="2" data-price="2000" data-name="Panier Bio">
+                                <button class="increment-btn bg-[#E1A624] text-[#384454] px-2 rounded-r" data-id="2">+</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 3 -->
+                <div class="product-card bg-[#384454] rounded-xl shadow-md overflow-hidden transition duration-300">
+                    <img src="./APB.jpg" alt="Produit 3" class="w-full h-48 object-cover">
+                    <div class="p-5">
+                        <h3 class="font-bold mb-2 text-white" style="font-size: 15px ; ">Attiéké + 3 morceaux poulets</h3>
+                        
+                        <div class="flex justify-between items-center">
+                            <span class="font-bold text-[#E1A624] text-center" style="font-size: 18px;">4.500 CFA</span>
+                            <div class="flex items-center" style="margin-top: 5px;">
+                                <button class="decrement-btn bg-[#E1A624] text-[#384454] px-2 rounded-l" data-id="3">-</button>
+                                <input type="number" min="0" value="0" class="quantity-input w-12 text-center border-t border-b border-gray-200" data-id="3" data-price="2500" data-name="Kit Technologie">
+                                <button class="increment-btn bg-[#E1A624] text-[#384454] px-2 rounded-r" data-id="3">+</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                 <!-- Product 4 -->
+                <div class="product-card bg-[#384454] rounded-xl shadow-md overflow-hidden transition duration-300">
+                    <img src="./burger.jpg" alt="Produit 4" class="w-full h-48 object-cover">
+                    <div class="p-5">
+                        <h3 class="font-bold  mb-2 text-white" style="font-size: 20px;">Burger</h3>
+                        
+                        <div class="flex justify-between items-center">
+                            <span class="font-bold text-[#E1A624]" style="font-size: 18px;" >2.500 CFA</span>
+                            <div class="flex items-center" style="margin-top: 5px;">
+                                <button class="decrement-btn bg-[#E1A624] text-[#384454] px-2 rounded-l" data-id="1">-</button>
+                                <input type="number" min="0" value="0" class="quantity-input w-12 text-center border-t border-b border-gray-200" data-id="1" data-price="2000" data-name="Boîte Gourmande">
+                                <button class="increment-btn bg-[#E1A624] text-[#384454] px-2 rounded-r" data-id="1">+</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+               
+            </div>
+
+             <div class="flex justify-center " style="margin-top: 50px;">
+                <h2 class="text-2xl font-bold mb-6 text-[#E1A624] text-center flex items-center" style="font-family: Bebas Neue; position:center; margin-bottom: 40px;">
+                <i data-feather="shopping-bag" class="mr-2"></i>
+                Suppléments
+                 </h2>
+            </div>
+            
+            <div class="grid grid-cols-2 md:grid-cols-2 lg:grid-cols-3 gap-3">
+                <!-- Product 1 -->
+                <div class="product-card bg-[#384454] rounded-xl shadow-md overflow-hidden transition duration-300">
+                    <img src="./ATT.jpg" alt="Produit 1" class="w-full h-48 object-cover">
+                    <div class="p-5">
+                        <h3 class="font-bold  mb-2 text-white" style="font-size: 20px;">Attiéké</h3>
+                        
+                        <div class="flex justify-between items-center">
+                            <span class="font-bold text-[#E1A624]" style="font-size: 18px;" >500 CFA</span>
+                            <div class="flex items-center" style="margin-top: 5px;">
+                                <button class="decrement-btn bg-[#E1A624] text-[#384454] px-2 rounded-l" data-id="1">-</button>
+                                <input type="number" min="0" value="0" class="quantity-input w-12 text-center border-t border-b border-gray-200" data-id="1" data-price="2000" data-name="Boîte Gourmande">
+                                <button class="increment-btn bg-[#E1A624] text-[#384454] px-2 rounded-r" data-id="1">+</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 2 -->
+                <div class="product-card bg-[#384454] rounded-xl shadow-md overflow-hidden transition duration-300">
+                    <img src="./ALL.jpg" alt="Produit 2" class="w-full h-48 object-cover">
+                    <div class="p-5">
+                        <h3 class="font-bold  mb-2 text-white" style="font-size: 18px;">Alloco</h3>
+                        
+                        <div class="flex justify-between items-center">
+                            <span class="font-bold text-[#E1A624] text-center" style="font-size: 18px;">1.000 CFA</span>
+                            <div class="flex items-center " style="margin-top: 5px;">
+                                <button class="decrement-btn bg-[#E1A624] text-[#384454] px-2 rounded-l" data-id="2">-</button>
+                                <input type="number" min="0" value="0" class="quantity-input w-12 text-center border-t border-b border-gray-200" data-id="2" data-price="2000" data-name="Panier Bio">
+                                <button class="increment-btn bg-[#E1A624] text-[#384454] px-2 rounded-r" data-id="2">+</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 3 -->
+                <div class="product-card bg-[#384454] rounded-xl shadow-md overflow-hidden transition duration-300">
+                    <img src="./Frite.jpg" alt="Produit 3" class="w-full h-48 object-cover">
+                    <div class="p-5">
+                        <h3 class="font-bold mb-2 text-white" style="font-size: 15px ; ">Frite</h3>
+                        
+                        <div class="flex justify-between items-center">
+                            <span class="font-bold text-[#E1A624] text-center" style="font-size: 18px;">1.000 CFA</span>
+                            <div class="flex items-center" style="margin-top: 5px;">
+                                <button class="decrement-btn bg-[#E1A624] text-[#384454] px-2 rounded-l" data-id="3">-</button>
+                                <input type="number" min="0" value="0" class="quantity-input w-12 text-center border-t border-b border-gray-200" data-id="3" data-price="2500" data-name="Kit Technologie">
+                                <button class="increment-btn bg-[#E1A624] text-[#384454] px-2 rounded-r" data-id="3">+</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+               
+            </div>
+
+
+             <div class="flex justify-center " style="margin-top: 50px;">
+                <h2 class="text-2xl font-bold mb-6 text-[#E1A624] text-center flex items-center" style="font-family: Bebas Neue; position:center; margin-bottom: 40px;">
+                <i data-feather="shopping-bag" class="mr-2"></i>
+                Desserts
+                 </h2>
+            </div>
+            
+            <div class="grid grid-cols-2 md:grid-cols-2 lg:grid-cols-3 gap-3">
+               
+
+                <!-- Product 2 -->
+                <div class="product-card bg-[#384454] rounded-xl shadow-md overflow-hidden transition duration-300">
+                    <img src="./Crepe choco.jpg" alt="Produit 2" class="w-full h-48 object-cover">
+                    <div class="p-5">
+                        <h3 class="font-bold  mb-2 text-white" style="font-size: 18px;">5 Crêpes au chocolat</h3>
+                        
+                        <div class="flex justify-between items-center">
+                            <span class="font-bold text-[#E1A624] text-center" style="font-size: 18px;">2.000 CFA</span>
+                            <div class="flex items-center " style="margin-top: 5px;">
+                                <button class="decrement-btn bg-[#E1A624] text-[#384454] px-2 rounded-l" data-id="2">-</button>
+                                <input type="number" min="0" value="0" class="quantity-input w-12 text-center border-t border-b border-gray-200" data-id="2" data-price="2000" data-name="Panier Bio">
+                                <button class="increment-btn bg-[#E1A624] text-[#384454] px-2 rounded-r" data-id="2">+</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 3 -->
+                <div class="product-card bg-[#384454] rounded-xl shadow-md overflow-hidden transition duration-300">
+                    <img src="./APB.jpg" alt="Produit 3" class="w-full h-48 object-cover">
+                    <div class="p-5">
+                        <h3 class="font-bold mb-2 text-white" style="font-size: 15px ; ">Attiéké + 3 morceaux poulets</h3>
+                        
+                        <div class="flex justify-between items-center">
+                            <span class="font-bold text-[#E1A624] text-center" style="font-size: 18px;">4.500 CFA</span>
+                            <div class="flex items-center" style="margin-top: 5px;">
+                                <button class="decrement-btn bg-[#E1A624] text-[#384454] px-2 rounded-l" data-id="3">-</button>
+                                <input type="number" min="0" value="0" class="quantity-input w-12 text-center border-t border-b border-gray-200" data-id="3" data-price="2500" data-name="Kit Technologie">
+                                <button class="increment-btn bg-[#E1A624] text-[#384454] px-2 rounded-r" data-id="3">+</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+               
+            </div>
+            
+        </section>
+
+        
+
+        

@@ -64,8 +64,8 @@
         </p>
         <div class="relative z-10 flex flex-col items-center justify-center h-full text-center" style="margin-top: -40px;">
           <h1 class="text-xl font-bold mb-4" style="font-family: Bebas Neue;">Découvrez nos délicieux plats</h1>
-          <button class="bg-[#E1A624] hover:bg-[#a86e35] text-white font-semibold py-2 px-6 rounded-full shadow-lg transition duration-300" style="font-family: Bebas Neue;">
-            Commander maintenant
+          <button class="bg-[#E1A624] hover:bg-[#a86e35] text-white  font-semibold py-2 px-6 rounded-full shadow-lg transition duration-300" style="font-family: Bebas Neue;">
+            <a href="menu.html">Commander maintenant</a>
           </button>
        </div>
      </div>
@@ -83,7 +83,7 @@
             </h2>
             </div>
             
-            <div class="grid grid-cols-2 md:grid-cols-2 lg:grid-cols-3 gap-6">
+            <div class="grid grid-cols-2 md:grid-cols-2 lg:grid-cols-3 gap-3">
                 <!-- Product 1 -->
                 <div class="product-card bg-[#384454] rounded-xl shadow-md overflow-hidden transition duration-300">
                     <img src="./Alloco oeuf.jpg" alt="Produit 1" class="w-full h-48 object-cover">
@@ -93,9 +93,9 @@
                         <div class="flex justify-between items-center">
                             <span class="font-bold text-[#E1A624]" style="font-size: 18px;" >2.500 CFA</span>
                             <div class="flex items-center" style="margin-top: 5px;">
-                                <button class="decrement-btn bg-gray-200 px-2 rounded-l" data-id="1">-</button>
+                                <button class="decrement-btn bg-[#E1A624] text-[#384454] px-2 rounded-l" data-id="1">-</button>
                                 <input type="number" min="0" value="0" class="quantity-input w-12 text-center border-t border-b border-gray-200" data-id="1" data-price="2000" data-name="Boîte Gourmande">
-                                <button class="increment-btn bg-gray-200 px-2 rounded-r" data-id="1">+</button>
+                                <button class="increment-btn bg-[#E1A624] text-[#384454] px-2 rounded-r" data-id="1">+</button>
                             </div>
                         </div>
                     </div>
@@ -110,9 +110,9 @@
                         <div class="flex justify-between items-center">
                             <span class="font-bold text-[#E1A624] text-center" style="font-size: 18px;">2.000 CFA</span>
                             <div class="flex items-center " style="margin-top: 5px;">
-                                <button class="decrement-btn bg-gray-200 px-2 rounded-l" data-id="2">-</button>
+                                <button class="decrement-btn bg-[#E1A624] text-[#384454] px-2 rounded-l" data-id="2">-</button>
                                 <input type="number" min="0" value="0" class="quantity-input w-12 text-center border-t border-b border-gray-200" data-id="2" data-price="2000" data-name="Panier Bio">
-                                <button class="increment-btn bg-gray-200 px-2 rounded-r" data-id="2">+</button>
+                                <button class="increment-btn bg-[#E1A624] text-[#384454] px-2 rounded-r" data-id="2">+</button>
                             </div>
                         </div>
                     </div>
@@ -127,9 +127,9 @@
                         <div class="flex justify-between items-center">
                             <span class="font-bold text-[#E1A624] text-center" style="font-size: 18px;">4.500 CFA</span>
                             <div class="flex items-center" style="margin-top: 5px;">
-                                <button class="decrement-btn bg-gray-200 px-2 rounded-l" data-id="3">-</button>
+                                <button class="decrement-btn bg-[#E1A624] text-[#384454] px-2 rounded-l" data-id="3">-</button>
                                 <input type="number" min="0" value="0" class="quantity-input w-12 text-center border-t border-b border-gray-200" data-id="3" data-price="2500" data-name="Kit Technologie">
-                                <button class="increment-btn bg-gray-200 px-2 rounded-r" data-id="3">+</button>
+                                <button class="increment-btn bg-[#E1A624] text-[#384454] px-2 rounded-r" data-id="3">+</button>
                             </div>
                         </div>
                     </div>
@@ -137,7 +137,94 @@
 
                
             </div>
+            
         </section>
+
+        
+
+        
+
+       <!-- Contact Section -->
+    <section class="py-20 bg-white" id="contact">
+        <div class="container mx-auto px-6 flex justify-center">
+            <div class="flex flex-col lg:flex-row">
+                <div class="lg:w-1/2 mb-12 lg:mb-0 lg:pr-12">
+                    <h2 class="text-3xl md:text-4xl font-bold text-[#E1A624] mb-6 flex justify-center" style="font-family: bebas neue;">Contactez-nous</h2>
+                    
+                   
+                    
+                    <div class="space-y-6">
+                        <div class="flex items-start">
+                            <div class="text-[#E1A624] mt-1 mr-4">
+                                <i class="fas fa-map-marker-alt text-xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-gray-800">Adresse</h4>
+                                <p class="text-gray-600">Abidjan, CÔTE D’IVOIRE</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start">
+                            <div class="text-[#E1A624] mt-1 mr-4">
+                                <i class="fas fa-phone-alt text-xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-gray-800">Téléphone</h4>
+                                <p class="text-gray-600">000000000</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start">
+                            <div class="text-[#E1A624] mt-1 mr-4">
+                                <i class="fas fa-envelope text-xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-gray-800">Email</h4>
+                                <p class="text-gray-600">mindup073@gmail.com </p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start">
+                            <div class="text-[#E1A624] mt-1 mr-4">
+                                <i class="fas fa-clock text-xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-gray-800">Horaires</h4>
+                                <p class="text-gray-600">Lundi-Vendredi: 9h-19h<br>Samedi: 9h-13h</p>
+                            </div>
+                        </div>
+                    </div>
+
+
+
+                </div>
+            </div>
+        </div>
+
+        <div class="bg-[#384454] px-6 py-8 sm:px-10 sm:py-12">
+                    <form id="messageform">
+                        <div class="grid grid-cols-1 gap-y-6">
+                            <div>
+                                <label for="name" class="block text-sm font-medium text-[#E1A624]">Nom complet</label>
+                                <input type="text" name="name" id="name" autocomplete="name" class="mt-1 block w-full border border-gray-300 rounded-md shadow-sm py-2 px-3 focus:outline-none focus:ring-indigo-500 focus:border-indigo-500">
+                            </div>
+                            <div>
+                                <label for="telephone" class="block text-sm font-medium text-[#E1A624]">Téléphone</label>
+                                <input type="tel" name="telephone" id="telephone" autocomplete="email" class="mt-1 block w-full border border-gray-300 rounded-md shadow-sm py-2 px-3 focus:outline-none focus:ring-indigo-500 focus:border-indigo-500">
+                            </div>
+                            <div>
+                                <label for="message" class="block text-sm font-medium text-[#E1A624]">Message</label>
+                                <textarea id="message" name="message" rows="4" class="mt-1 block w-full border border-gray-300 rounded-md shadow-sm py-2 px-3 focus:outline-none focus:ring-indigo-500 focus:border-indigo-500"></textarea>
+                            </div>
+                            <div>
+                                <button type="submit" class="inline-flex justify-center py-2 px-4 border border-transparent shadow-sm text-sm font-medium rounded-md text-[#384454] bg-[#E1A624] hover:bg-white focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-indigo-500">
+                                    Envoyer le message
+                                </button>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+
         <!-- Checkout Modal -->
         <div id="checkoutModal" class="hidden fixed inset-0 bg-black bg-opacity-50 flex items-center justify-center z-50 px-4">
             <div class="bg-white rounded-xl shadow-2xl max-w-md w-full max-h-[90vh] overflow-y-auto">
